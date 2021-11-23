@@ -4,8 +4,8 @@ Welcome to the minecraft-server wiki!
 
 ## DiscordSRV
 
-https://github.com/DiscordSRV/DiscordSRV
-[DiscordSRV | SpigotMC - High Performance Minecraft](https://www.spigotmc.org/resources/discordsrv.18494/)
+* https://github.com/DiscordSRV/DiscordSRV
+* [DiscordSRV | SpigotMC - High Performance Minecraft](https://www.spigotmc.org/resources/discordsrv.18494/)
 
 アップデート
 
